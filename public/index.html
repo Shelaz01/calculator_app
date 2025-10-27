@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="calculator-container">
+        <div class="calculator-header">
+            <h1>Advanced Calculator</h1>
+            <p>Perform calculations with ease</p>
+        </div>
+        
+        <div class="calculator-content">
+            <div class="calculator">
+                <div class="display-container">
+                    <div class="display">
+                        <div class="previous-operation"></div>
+                        <div class="current-operation">0</div>
+                    </div>
+                </div>
+                
+                <div class="buttons-grid">
+                    <!-- First row -->
+                    <button class="button function" data-action="clear">C</button>
+                    <button class="button function" data-action="backspace">⌫</button>
+                    <button class="button function" data-action="percentage">%</button>
+                    <button class="button operation" data-operation="÷">÷</button>
+                    
+                    <!-- Second row -->
+                    <button class="button number" data-number="7">7</button>
+                    <button class="button number" data-number="8">8</button>
+                    <button class="button number" data-number="9">9</button>
+                    <button class="button operation" data-operation="×">×</button>
+                    
+                    <!-- Third row -->
+                    <button class="button number" data-number="4">4</button>
+                    <button class="button number" data-number="5">5</button>
+                    <button class="button number" data-number="6">6</button>
+                    <button class="button operation" data-operation="-">-</button>
+                    
+                    <!-- Fourth row -->
+                    <button class="button number" data-number="1">1</button>
+                    <button class="button number" data-number="2">2</button>
+                    <button class="button number" data-number="3">3</button>
+                    <button class="button operation" data-operation="+">+</button>
+                    
+                    <!-- Fifth row -->
+                    <button class="button function" data-action="square">x²</button>
+                    <button class="button number" data-number="0">0</button>
+                    <button class="button function" data-action="decimal">.</button>
+                    <button class="button equals" data-action="calculate">=</button>
+                    
+                    <!-- Sixth row -->
+                    <button class="button function" data-action="sqrt">√</button>
+                    <button class="button function" data-action="negate">±</button>
+                </div>
+            </div>
+            
+            <div class="history-section">
+                <h2 class="history-title">Calculation History</h2>
+                <div class="history-list" id="historyList">
+                    <!-- History items will be added here dynamically -->
+                </div>
+                <button class="clear-history" id="clearHistory">Clear History</button>
+            </div>
+        </div>
+        
+        <div class="instructions">
+            <p>Tip: You can use your keyboard to input numbers and operations</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
